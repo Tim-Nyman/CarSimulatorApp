@@ -16,6 +16,7 @@ namespace CarSimulator.Server.Factories
             {
                 CardinalDirection = CardinalDirection.North,
                 GasValue = 20
+
             };
         }
     }
